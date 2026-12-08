@@ -386,7 +386,7 @@ if __name__ == "__main__":
     inputPara['ext_si']=opts.ext_si
     inputPara['ext_ai']=opts.ext_ai
     inputPara['ext_debug']=opts.ext_debug
-    inputPara['debug_lvl']=opts.alg
+    inputPara['debug_lvl']=opts.debug_lvl    #inputPara['debug_lvl']=opts.alg
     inputPara['alg']=opts.alg
     inputPara['alg_sign']=opts.alg_sign
     inputPara['backfill']=opts.backfill

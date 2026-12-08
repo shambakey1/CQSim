@@ -34,7 +34,7 @@ class Node_struc:
     def read_list(self,source_str):
         #self.debug.debug("* "+self.myInfo+" -- read_list",5)
         result_list=[]
-        regex_str = "[\[,]([^,\[\]]*)"
+        regex_str = r"[\[,]([^,\[\]]*)"
         result_list=re.findall(regex_str,source_str)
         for item in result_list:
             item=int(item)
